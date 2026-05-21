@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+    <title>Customer CRM</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>Customer Relationship Manager</h1>
+
+        <!-- CUSTOMER FORM -->
+
+        <div class="form-container">
+
+            <input type="text"
+                   id="firstName"
+                   placeholder="First Name">
+
+            <input type="text"
+                   id="lastName"
+                   placeholder="Last Name">
+
+            <input type="email"
+                   id="email"
+                   placeholder="Email">
+
+            <button onclick="addCustomer()">
+                   Add Customer
+            </button>
+
+           <button onclick="updateCustomer()">
+               Update Customer
+           </button>
+
+        </div>
+
+        <!-- CUSTOMER TABLE -->
+
+        <table>
+
+            <thead>
+
+                <tr>
+
+                    <th>ID</th>
+                    <th>First Name</th>
+                    <th>Last Name</th>
+                    <th>Email</th>
+                    <th>Actions</th>
+
+                </tr>
+
+            </thead>
+
+            <tbody id="customerTableBody">
+
+            </tbody>
+
+        </table>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
